@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="geo_primary">#0F766E</color>
+    <color name="geo_primary_dark">#0F172A</color>
+    <color name="geo_primary_light">#CCFBF1</color>
+    <color name="geo_accent">#F97316</color>
+    <color name="geo_success">#16A34A</color>
+    <color name="geo_warning">#F59E0B</color>
+    <color name="geo_danger">#DC2626</color>
+    <color name="geo_background">#F8FAFC</color>
+    <color name="geo_surface">#FFFFFFFF</color>
+    <color name="geo_surface_alt">#E2E8F0</color>
+    <color name="geo_text">#0F172A</color>
+    <color name="geo_text_secondary">#64748B</color>
+    <color name="geo_border">#CBD5E1</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
